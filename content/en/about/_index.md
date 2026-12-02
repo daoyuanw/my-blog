@@ -11,14 +11,15 @@ Email: wu.dao@northeastern.edu<br>
 Born: August, 1998,Yan'an, Shaan'Xi Province<br>
 Nationality: China
  
-### Research Areas
-- Computational Social Science
-- Health Communication
-- Political Communication
+### Coursework
+Discrete Math, Intensive Foundation of Computer Science
+
 
 ### Education
-2019, B.A. in Broadcast and Television Science, Lanzhou University<br>
+2029, M.S. in Computer Science, Northeastern University
 2021, M.A. in Journalism and Communication, Xi'an Jiaotong University
+2019, B.A. in Broadcast and Television Science, Lanzhou University<br>
+
 
 ### Honours & awards
 2020, Excellent Postgraduate Cadre, Xi'an Jiaotong University<br>
