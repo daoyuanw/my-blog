@@ -2,47 +2,47 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/en/</loc>
+    <loc>https://www.daoyuanwu.cn/en/</loc>
     <lastmod>2025-10-29T02:36:52+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/en/posts/</loc>
+    <loc>https://www.daoyuanwu.cn/en/posts/</loc>
     <lastmod>2025-10-29T02:36:52+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/en/2025/10/29/hello-shell/</loc>
+    <loc>https://www.daoyuanwu.cn/en/2025/10/29/hello-shell/</loc>
     <lastmod>2025-10-29T02:36:52+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://www.daoyuanwu.cn/</loc>
     <lastmod>2025-10-29T02:36:52+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/en/2025/08/06/zen-of-python/</loc>
+    <loc>https://www.daoyuanwu.cn/en/2025/08/06/zen-of-python/</loc>
     <lastmod>2025-08-06T08:24:33+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/en/about/</loc>
+    <loc>https://www.daoyuanwu.cn/en/about/</loc>
     <lastmod>2025-08-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/posts/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/posts/</loc>
     <lastmod>2025-08-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/</loc>
     <lastmod>2025-08-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/about/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/about/</loc>
     <lastmod>2025-08-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/2025/08/06/css/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/2025/08/06/css/</loc>
     <lastmod>2025-08-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/2025/04/23/linux/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/2025/04/23/linux/</loc>
     <lastmod>2025-04-23T22:06:04+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/2025/04/22/culture/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/2025/04/22/culture/</loc>
     <lastmod>2025-04-22T22:56:31+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/cn/2024/06/25/info-overload/</loc>
+    <loc>https://www.daoyuanwu.cn/cn/2024/06/25/info-overload/</loc>
     <lastmod>2024-06-25T11:47:18+08:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://www.daoyuanwu.cn/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://www.daoyuanwu.cn/tags/</loc>
   </url>
 </urlset>
